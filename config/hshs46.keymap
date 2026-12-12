@@ -182,7 +182,7 @@
 &trans  &trans  &trans  &trans  &trans  &trans                                                               &trans  &trans    &kp UP_ARROW  &kp HOME  &kp LC(LEFT_SHIFT)  &trans
 &trans  &trans  &trans  &trans  &trans  &trans                                                               &trans  &kp LEFT  &kp RIGHT     &trans    &trans              &trans
 &trans  &trans  &trans  &trans  &trans  &trans  &trans                                    &trans             &trans  &trans    &kp DOWN      &trans    &trans              &trans
-                                &trans  &trans  &kp LEFT_CONTROL  &kp LSHIFT  &kp RSHIFT  &kp RIGHT_CONTROL  &trans
+                                &trans  &kp LEFT_CONTROL  &trans  &kp LSHIFT  &kp RSHIFT  &trans  &kp RIGHT_CONTROL  &trans
             >;
         };
 
