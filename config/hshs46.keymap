@@ -169,7 +169,7 @@
  */
 
             bindings = <
-&kp TAB &kp ESC      &kp W       &kp E  &kp R  &kp T                                                                             &mt Y Q     &kp U     &kp I      &kp O    &none              &nav_word 1
+&kp TAB &kp ESC      &kp W       &kp E  &kp R  &kp T                                                                             &mt Y Q     &kp U     &kp I      &kp O    &mau_word 4        &nav_word 1
 &none   &kp A        &kp S       &kp D  &kp F  &kp G                                                                             &kp H       &kp J     &kp K      &kp L    &kp P              &none
 &none   &kp Z        &kp X       &kp C  &kp V  &kp B             &sk LEFT_WIN                                      &sk LEFT_ALT  &kp N       &kp M     &kp COMMA  &kp DOT  &mt EXCL QUESTION  &none
                                         &none  &sk LEFT_CONTROL  &none         &schiftnum 2 RIGHT_SHIFT     &sl 3  &none         &caps_word  &none
@@ -179,7 +179,7 @@
         Frecce {
             display-name = "mouve";
             bindings = <
-&trans  &trans  &trans  &trans  &trans  &trans                                                               &trans  &trans    &kp UP_ARROW  &mau_word 4  &kp LC(LEFT_SHIFT)  &trans
+&trans  &trans  &trans  &trans  &trans  &trans                                                               &trans  &trans    &kp UP_ARROW  &kp HOME  &kp LC(LEFT_SHIFT)  &trans
 &trans  &trans  &trans  &trans  &trans  &trans                                                               &trans  &kp LEFT  &kp RIGHT     &trans    &trans              &trans
 &trans  &trans  &trans  &trans  &trans  &trans  &trans                                    &trans             &trans  &trans    &kp DOWN      &trans    &trans              &trans
                                 &trans  &trans  &kp LEFT_CONTROL  &kp LSHIFT  &kp RSHIFT  &kp RIGHT_CONTROL  &trans
