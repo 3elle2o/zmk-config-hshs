@@ -135,22 +135,10 @@
             layers = <0 2 1>;
         };
 
-        esc {
-            bindings = <&kp ESC>;
-            key-positions = <3 4>;
-            layers = <0 2 1>;
-        };
-
         del {
             bindings = <&kp DELETE>;
             key-positions = <16 28>;
             layers = <0 2 1>;
-        };
-
-        ctrlshift {
-            bindings = <&kp LC(LEFT_SHIFT)>;
-            key-positions = <17 29>;
-            layers = <1>;
         };
 
         Apostrovo {
@@ -163,12 +151,6 @@
             bindings = <&kp LEFT_SHIFT>;
             key-positions = <41 39>;
             layers = <0>;
-        };
-
-        esc2 {
-            bindings = <&kp ESC>;
-            key-positions = <7 8>;
-            layers = <0 2 1>;
         };
     };
 
@@ -187,7 +169,7 @@
  */
 
             bindings = <
-&kp TAB &nav_word 1  &w_mau 4 W  &kp E  &kp R  &kp T                                                                             &mt Y Q     &kp U     &kp I      &kp O    &none              &none
+&kp TAB &kp ESC      &w_mau 4 W  &kp E  &kp R  &kp T                                                                             &mt Y Q     &kp U     &kp I      &kp O    &none              &nav_word 1
 &none   &kp A        &kp S       &kp D  &kp F  &kp G                                                                             &kp H       &kp J     &kp K      &kp L    &kp P              &none
 &none   &kp Z        &kp X       &kp C  &kp V  &kp B             &sk LEFT_WIN                                      &sk LEFT_ALT  &kp N       &kp M     &kp COMMA  &kp DOT  &mt EXCL QUESTION  &none
                                         &none  &sk LEFT_CONTROL  &none         &schiftnum 2 RIGHT_SHIFT     &sl 3  &none         &caps_word  &none
@@ -197,9 +179,9 @@
         Frecce {
             display-name = "mouve";
             bindings = <
-&trans  &trans  &trans  &trans  &trans  &trans                                                               &trans  &trans    &kp UP_ARROW  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans                                                               &trans  &kp LEFT  &kp RIGHT     &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &trans                                    &trans             &trans  &trans    &kp DOWN      &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans                                                               &trans  &trans    &kp UP_ARROW  &kp HOME  &kp LC(LEFT_SHIFT)  &trans
+&trans  &trans  &trans  &trans  &trans  &trans                                                               &trans  &kp LEFT  &kp RIGHT     &trans    &trans              &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans                                    &trans             &trans  &trans    &kp DOWN      &trans    &trans              &trans
                                 &trans  &trans  &kp LEFT_CONTROL  &kp LSHIFT  &kp RSHIFT  &kp RIGHT_CONTROL  &trans
             >;
         };
@@ -219,7 +201,7 @@
             bindings = <
 &kp F2  &kp F4  &kp LBKT   &kp RBKT  &kt LBRC       &kp RBRC                              &kp AT    &none      &none      &none      &none            &none
 &none   &none  &kp PIPE   &kp BSLH  &kp LESS_THAN  &kp GT                                &porca    &kp LPAR   &kp RPAR   &kp UNDER  &troia           &none
-&none   &none  &kp CARET  &kp HASH  &kp DOLLAR     &kp AMPS  &none                &none  &kp HOME  &kp SLASH  &kp COLON  &kp SEMI   &kp PRINTSCREEN  &none
+&none   &none  &none   &kp CARET  &kp HASH  &kp DOLLAR       &none                &none  &kp AMPS  &kp SLASH  &kp COLON  &kp SEMI   &kp PRINTSCREEN  &none
                                     &none          &none     &none  &none  &none  &none  &none     &none
             >;
         };
