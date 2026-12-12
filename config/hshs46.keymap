@@ -137,7 +137,7 @@
 
         esc {
             bindings = <&kp ESC>;
-            key-positions = <29 17>;
+            key-positions = <3 4>;
             layers = <0 2 1>;
         };
 
@@ -163,6 +163,12 @@
             bindings = <&kp LEFT_SHIFT>;
             key-positions = <41 39>;
             layers = <0>;
+        };
+
+        esc2 {
+            bindings = <&kp ESC>;
+            key-positions = <7 8>;
+            layers = <0 2 1>;
         };
     };
 
